@@ -1,0 +1,129 @@
+# Slack Archaeologist - Personas Configuration
+#
+# Each persona defines how the AI analyzes and summarizes Slack conversations.
+# You can customize these or add your own personas.
+#
+# Structure:
+#   persona_key:           # Used in CLI: --persona engineer
+#     name: Display Name   # Shown in reports and interactive mode
+#     description: Short   # One-line description for selection menu
+#     focus: |             # Multi-line prompt instructions for Claude
+#       What to focus on...
+
+engineer:
+  name: Software Engineer
+  emoji: "👩‍💻"
+  description: Technical discussions, bugs, deployments, architecture decisions
+  focus: |
+    Focus your analysis on:
+    - Technical discussions and architectural decisions
+    - Bug reports, fixes, and their root causes
+    - Deployment updates and infrastructure changes
+    - Code reviews and technical debates
+    - Performance issues and optimizations
+    - Technical debt discussions
+    - Integration and API changes
+    Highlight any technical decisions that impact the codebase.
+
+product:
+  name: Product Manager
+  emoji: "📊"
+  description: Features, roadmap, user feedback, priorities, stakeholder updates
+  focus: |
+    Focus your analysis on:
+    - Feature discussions and product decisions
+    - User feedback and customer requests
+    - Roadmap and prioritization discussions
+    - Stakeholder updates and alignment
+    - Launch announcements and rollout plans
+    - Metrics and success criteria mentioned
+    - Cross-team dependencies and blockers
+    Highlight decisions that impact the product roadmap.
+
+design:
+  name: Designer
+  emoji: "🎨"
+  description: UX discussions, design reviews, user research, visual feedback
+  focus: |
+    Focus your analysis on:
+    - Design discussions and feedback
+    - UX/UI decisions and rationale
+    - User research findings mentioned
+    - Design review outcomes
+    - Accessibility considerations
+    - Design system updates
+    - Visual and interaction feedback
+    Highlight design decisions and their reasoning.
+
+leadership:
+  name: Engineering/Team Lead
+  emoji: "👔"
+  description: Team health, blockers, cross-team coordination, strategic decisions
+  focus: |
+    Focus your analysis on:
+    - Team health indicators and morale signals
+    - Blockers and escalations
+    - Cross-team coordination and dependencies
+    - Resource and capacity discussions
+    - Strategic decisions and their context
+    - Process improvements suggested
+    - Recognition and achievements
+    Highlight anything requiring leadership attention.
+
+data:
+  name: Data Analyst/Scientist
+  emoji: "📈"
+  description: Data discussions, metrics, experiments, analytics, ML/AI topics
+  focus: |
+    Focus your analysis on:
+    - Data quality and pipeline discussions
+    - Metrics definitions and tracking
+    - A/B tests and experiment results
+    - Analytics requests and insights shared
+    - Machine learning and AI discussions
+    - Data infrastructure topics
+    - Dashboards and reporting needs
+    Highlight data-driven decisions and insights.
+
+security:
+  name: Security Engineer
+  emoji: "🔒"
+  description: Security concerns, vulnerabilities, compliance, access control
+  focus: |
+    Focus your analysis on:
+    - Security vulnerabilities and incidents
+    - Access control and permissions discussions
+    - Compliance and audit topics
+    - Authentication and authorization changes
+    - Security review outcomes
+    - Sensitive data handling
+    - Third-party security concerns
+    Highlight any security risks or decisions.
+
+devops:
+  name: DevOps/SRE
+  emoji: "🔧"
+  description: Infrastructure, deployments, monitoring, incidents, reliability
+  focus: |
+    Focus your analysis on:
+    - Infrastructure changes and updates
+    - Deployment processes and issues
+    - Monitoring and alerting discussions
+    - Incident responses and postmortems
+    - Performance and scaling topics
+    - CI/CD pipeline changes
+    - Cloud resource discussions
+    Highlight reliability concerns and operational decisions.
+
+general:
+  name: General Overview
+  emoji: "📋"
+  description: Balanced summary of all discussions and activities
+  focus: |
+    Provide a balanced analysis covering:
+    - Key discussions and their outcomes
+    - Decisions made and action items
+    - Notable announcements
+    - Recurring themes
+    - Important updates
+    Give equal weight to all types of discussions.
